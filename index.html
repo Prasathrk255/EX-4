@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sports Portal</title>
+  <style>
+    /* Reset */
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+    body {font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f0f4f8; color: #333;}
+
+    /* Navigation Bar */
+    nav {background: linear-gradient(90deg, #004d99, #0073e6); display: flex; justify-content: space-between; align-items: center; padding: 12px 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); position: sticky; top: 0;}
+    .logo {font-size: 24px; font-weight: bold; color: #fff; letter-spacing: 1px;}
+    .nav-links {list-style: none; display: flex; gap: 20px;}
+    .nav-links li a {color: #fff; text-decoration: none; font-weight: 500; padding: 6px 10px; border-radius: 6px; transition: background 0.3s, transform 0.3s;}
+    .nav-links li a:hover {background: rgba(255,255,255,0.2); transform: scale(1.05);}
+
+    /* Hero Section */
+    .hero {background: url('https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover; height: 60vh; display: flex; align-items: center; justify-content: center; color: #fff; text-align: center;}
+    .hero h1 {font-size: 48px; text-shadow: 2px 2px 6px rgba(0,0,0,0.5);}
+
+    /* Content Sections */
+    section {padding: 40px 20px; max-width: 1000px; margin: auto;}
+    h2 {color: #004d99; margin-bottom: 16px;}
+    p {line-height: 1.6; margin-bottom: 20px;}
+
+    /* Footer */
+    footer {background: #00264d; color: #ddd; text-align: center; padding: 14px; margin-top: 40px; font-size: 14px;}
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      nav {flex-direction: column; align-items: flex-start;}
+      .nav-links {flex-direction: column; width: 100%; gap: 10px; margin-top: 10px;}
+      .nav-links li a {display: block; width: 100%;}
+      .hero h1 {font-size: 32px;}
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">Sports Portal</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#news">News</a></li>
+      <li><a href="#fixtures">Fixtures</a></li>
+      <li><a href="#standings">Standings</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <h1>Welcome to the Ultimate Sports Experience</h1>
+  </div>
+
+  <section id="home">
+    <h2>About Us</h2>
+    <p>Welcome to the Sports Portal — your one-stop destination for all things sports. From live scores to exclusive interviews, we bring you closer to the action every day.</p>
+  </section>
+
+  <section id="news">
+    <h2>Latest News</h2>
+    <p>Stay updated with the latest happenings in football, basketball, tennis, and more. Catch breaking news, transfer updates, and expert opinions from around the globe.</p>
+  </section>
+
+  <section id="fixtures">
+    <h2>Upcoming Fixtures</h2>
+    <p>Check out the latest match schedules and never miss a game. Plan your week with our comprehensive fixture list for all major leagues and tournaments.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Have feedback or suggestions? Reach out to our team at <a href="mailto:info@sportsportal.com">info@sportsportal.com</a>.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Sports Portal. All rights reserved.</p>
+  </footer>
+</body>
+</html>
